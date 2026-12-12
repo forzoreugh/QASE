@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","17473","resetPasswordWithValideEmail","QASE UI Suite1","2026-12-12","failed","2026-12-12","tests.ui.ResetPasswordTest","All UI tests","tests.ui.ResetPasswordTest","resetPasswordWithValideEmail"
+"Проверка успешного создания аккаунта через Email","28136","checkSignUpWithInvalidEmail","QASE UI Suite1","2026-12-12","failed","2026-12-12","tests.ui.SignUpTest","All UI tests","tests.ui.SignUpTest","checkSignUpWithInvalidEmail"
+"","17155","goToLoginPage","QASE UI Suite1","2026-12-12","failed","2026-12-12","tests.ui.ResetPasswordTest","All UI tests","tests.ui.ResetPasswordTest","goToLoginPage"
+"","17047","resetPasswordWithInvalideEmail","QASE UI Suite1","2026-12-12","failed","2026-12-12","tests.ui.ResetPasswordTest","All UI tests","tests.ui.ResetPasswordTest","resetPasswordWithInvalideEmail"
+"","17500","resetPasswordWithEmptyEmail","QASE UI Suite1","2026-12-12","failed","2026-12-12","tests.ui.ResetPasswordTest","All UI tests","tests.ui.ResetPasswordTest","resetPasswordWithEmptyEmail"
+"Проверка успешного создания аккаунта через Email","17036","checkSignUpWithInvalidConfirmPassword","QASE UI Suite1","2026-12-12","failed","2026-12-12","tests.ui.SignUpTest","All UI tests","tests.ui.SignUpTest","checkSignUpWithInvalidConfirmPassword"
+"Проверка успешного создания аккаунта через Email","17071","checkSignUpWithInvalidPassword","QASE UI Suite1","2026-12-12","failed","2026-12-12","tests.ui.SignUpTest","All UI tests","tests.ui.SignUpTest","checkSignUpWithInvalidPassword"
